@@ -81,7 +81,7 @@ This project fulfills the "Enterprise Agents" track requirements by implementing
 Follow these steps to get the office up and running.
 
 1.- Clone the repo, obviously:
-        git clone https://github.com/your-user/The_dev_team_dream.git
+        git clone https://github.com/NasabeSanchez/The-Dev-team-dream-Mexican-Enterprise-Edition-.git
         cd The_dev_team_dream
         
 2.- Create a virtual environment (be professional):
