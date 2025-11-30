@@ -1,0 +1,23 @@
+# Configuration files and secrets    
+# Exclude the environment variables file to avoid exposing secret keys.
+.env
+
+# Documentation folders and generated assets
+Documentación/
+
+# Python virtual environments
+# Exclude virtual environment folders to avoid including libraries in the repo.
+venv/
+*.venv/
+env/
+
+# Python generated files
+*.pyo
+*.pyc
+# Exclude bytecode cache and other temporary files.
+__pycache__/
+*.pyc
+
+# Editor and tool configuration files
+.vscode/
+.ipynb_checkpoints/
