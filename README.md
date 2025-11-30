@@ -80,22 +80,32 @@ This project fulfills the "Enterprise Agents" track requirements by implementing
 # 🛠️ Para Echarlo a Andar (Installation)
 Follow these steps to get the office up and running.
 
-1.- Clone the repo, obviously:
+1. **Clone the repo, obviously:**
+```bash
         git clone https://github.com/NasabeSanchez/The-Dev-team-dream-Mexican-Enterprise-Edition-.git
         cd The_dev_team_dream
+```
         
-2.- Create a virtual environment (be professional):
+2. **Create a virtual environment (be professional):**
+```bash
         python -m venv venv
         source venv/bin/activate  # On Windows: venv\Scripts\activate
-3.- Install dependencies:
+```
+3. **Install dependencies:**
+```bash
         pip install -r requirements.txt
-4.- Set up your secrets: Create a .env file in the root (copy from .env.example) and add your Google API key (from AI studio):
+```
+4. **Set up your secrets: Create a .env file in the root (copy from .env.example) and add your Google API key (from AI studio):**
+```bash
         GOOGLE_API_KEY="your_actual_api_key"
-5.- Run the Office (¡A trabajar!):
+```
+5. **Run the Office (¡A trabajar!):**
+```bash
         python -m src.cli
+```
 
 📂 Project Structure
-
+```text
 The_dev_team_dream/
 ├── config               # Configuration management
 ├── src/
@@ -108,6 +118,7 @@ The_dev_team_dream/
 ├── README.md            # You are here
 ├── requirements.txt     # Dependencies
 └── .gitignore           # Gitignore
+```
 
 Made with 💻, 🍵, and a lot of patience by [Natalia_Sanchez_Benitez].
 
